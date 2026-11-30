@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>تحدّي الغازات | مراجعة المكتسبات السابقة</title>
+<style>
+:root{color-scheme:dark;--bg:#080e1c;--panel:#131d32;--panel2:#1b2842;--text:#f3f7ff;--muted:#adbdd4;--a:#6de4d1;--b:#8a9bff;--ok:#42dba9;--bad:#ff8492;--border:#31405c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(ellipse at 80% 8%,#25346b 0%,transparent 42%),radial-gradient(ellipse at 10% 85%,#103c4a 0%,transparent 38%),var(--bg);color:var(--text);font-family:Tahoma,Arial,sans-serif;min-height:100vh;line-height:1.8}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#fff 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,#000,transparent 80%)}
+.app{width:min(880px,calc(100% - 30px));margin:30px auto 45px;position:relative}.brand{text-align:center;color:var(--muted);font-size:13px;letter-spacing:.2px}.hero{text-align:center;padding:14px 10px 17px}.tag{display:inline-block;background:#13313a;border:1px solid #286f6d;color:#a6f9eb;border-radius:100px;padding:4px 16px;font-size:13px}.hero h1{font-size:clamp(29px,5vw,46px);margin:10px 0 3px;line-height:1.4}.hero h1 span{color:var(--a)}.hero p{color:var(--muted);margin:0;font-size:16px}.card{background:rgba(19,29,50,.95);border:1px solid var(--border);border-radius:24px;box-shadow:0 20px 48px #0005;padding:clamp(18px,4vw,32px);overflow:hidden}.mini{color:var(--muted);font-size:14px}.hide{display:none!important}.primary,.secondary{font:inherit;font-weight:700;border-radius:14px;padding:12px 24px;cursor:pointer;transition:transform .16s,background .16s;border:0}.primary{background:linear-gradient(110deg,var(--a),#85b4ff);color:#081629}.primary:hover:not(:disabled),.secondary:hover:not(:disabled){transform:translateY(-2px)}.secondary{color:var(--text);background:var(--panel2);border:1px solid var(--border)}button:disabled{opacity:.48;cursor:not-allowed}.intro{display:grid;gap:22px;text-align:center}.intro h2{margin:0;font-size:24px}.intro p{color:var(--muted);margin:0}.statbar{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:12px;font-weight:700}.pill{padding:3px 12px;border:1px solid var(--border);border-radius:100px;background:var(--panel2);color:var(--muted)}.progress{height:9px;background:#283651;border-radius:100px;overflow:hidden;margin-bottom:23px}.progress div{height:100%;width:0;background:linear-gradient(90deg,var(--a),var(--b));transition:width .4s}.question{font-size:clamp(19px,3vw,24px);font-weight:700;margin:15px 0 18px;line-height:1.8}.options{display:grid;grid-template-columns:1fr 1fr;gap:12px}.choice{text-align:right;background:#192641;color:var(--text);border:1.5px solid #41516c;border-radius:16px;padding:15px;min-height:75px;display:flex;align-items:center;gap:12px;font:inherit;font-size:17px;cursor:pointer;transition:background .18s,transform .18s,border-color .18s}.choice:hover:not(:disabled){transform:translateY(-2px);background:#233653;border-color:var(--a)}.letter{display:grid;place-items:center;width:30px;height:30px;flex-shrink:0;background:#2b3c59;border-radius:10px;color:var(--a);font-weight:700}.choice.right{border-color:var(--ok);background:#123d38}.choice.wrong{border-color:var(--bad);background:#4d2436}.choice:disabled{cursor:default}.feedback{margin-top:18px;border:1px solid var(--border);padding:14px 17px;border-radius:15px;background:#182740}.feedback strong{display:block;margin-bottom:5px}.feedback.good strong{color:var(--ok)}.feedback.no strong{color:var(--bad)}.actions{display:flex;justify-content:flex-end;gap:10px;margin-top:18px}.visual{display:flex;gap:18px;justify-content:center;align-items:center;margin:10px auto 0;max-width:420px}.particleBox{flex:1;border:1px solid var(--border);background:#0c172d;border-radius:14px;padding:10px 7px;text-align:center}.particleBox b{display:block;font-size:13px;margin-top:9px;color:var(--muted)}.track{position:relative;height:52px;border-radius:8px;background:repeating-linear-gradient(90deg,#ffffff09 0 16px,#ffffff14 16px 17px);overflow:hidden}.dot{position:absolute;top:18px;right:8px;width:16px;height:16px;border-radius:100%;background:var(--a);box-shadow:0 0 12px var(--a);animation:move 1.7s linear infinite alternate}.heavy .dot{width:25px;height:25px;top:14px;background:var(--b);box-shadow:0 0 12px var(--b);animation-duration:3.4s}@keyframes move{0%{right:8px}100%{right:calc(100% - 34px)}}.formula{text-align:center;font-size:clamp(18px,3vw,25px);background:#0e2035;padding:10px;border-radius:12px;direction:ltr;display:inline-block;max-width:100%;margin:auto}.formula sub{font-size:.7em}footer{text-align:center;color:var(--muted);font-size:13px;padding:20px 0 10px}.result{text-align:center;display:grid;justify-items:center;gap:12px}.result .big{font-size:65px;line-height:1.3;color:var(--a);font-weight:800}.review{text-align:right;width:100%;margin:12px 0}.reviewItem{padding:13px;border-bottom:1px solid var(--border)}.reviewItem .correct{color:var(--ok);font-size:14px}.reviewItem .incorrect{color:var(--bad);font-size:14px}.result h2{margin:0}.sr{position:absolute;clip:rect(0,0,0,0);width:1px;height:1px;overflow:hidden}@media(max-width:600px){.options{grid-template-columns:1fr}.app{margin-top:16px}.choice{min-height:58px}.hero h1{font-size:31px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.001ms!important;transition-duration:.001ms!important}}
+</style>
+</head>
+<body>
+<main class="app">
+<div class="brand">الثانوية العشرون بشرق الدمام • كيمياء 2-1</div>
+<header class="hero"><div class="tag">مراجعة المكتسبات السابقة • الغازات 6-1</div><h1>تحدّي <span>عالم الغازات</span></h1><p>ماذا تتذكرين عن حركة الجسيمات وسلوك الغازات؟</p></header>
+<section class="card intro" id="startScreen">
+<h2>جاهزة للتحدّي؟ 🧪</h2>
+<p>5 أسئلة اختيار من متعدد</p>
+<div><button class="primary" id="startBtn">ابدئي التحدّي ←</button></div>
+</section>
+<section class="card hide" id="quizScreen" aria-live="polite">
+<div class="statbar"><span id="counter">السؤال 1 من 5</span><span class="pill" id="score">النقاط: 0</span></div>
+<div class="progress" aria-label="التقدم"><div id="bar"></div></div>
+<div class="mini" id="level">استرجاع وفهم</div>
+<div class="question" id="question"></div>
+<div class="options" id="options"></div>
+<div class="feedback hide" id="feedback" role="status"><strong id="feedbackTitle"></strong><span id="feedbackText"></span></div>
+<div class="actions"><button class="primary hide" id="nextBtn">السؤال التالي ←</button></div>
+</section>
+<section class="card result hide" id="resultScreen" aria-live="polite">
+<div class="tag">انتهى التحدّي</div><h2 id="resultTitle"></h2><div class="big" id="finalScore"></div><p id="resultMessage"></p>
+<div class="review" id="review"></div>
+<button class="primary" id="againBtn">إعادة المحاولة ↻</button>
+</section>
+<footer>معلمة المقرر: أ. مشاعل القحطاني &nbsp; | &nbsp; مديرة المدرسة: أ. منيرة العصيمي</footer>
+</main>
+<script>
+'use strict';
+const questions=[
+{level:'نظرية الحركة الجزيئية',q:'أي العبارات الآتية تصف جسيمات الغاز وفق نظرية الحركة الجزيئية؟',choices:['ساكنة ومتراصة','تتحرك باستمرار وعشوائيًا','لا تتصادم مع جدران الوعاء','تتحرك جميعها بالسرعة نفسها'],answer:1,why:'جسيمات الغاز في حركة مستمرة وعشوائية، وتتصادم فيما بينها ومع جدران الوعاء.'},
+{level:'الانضغاط والتمدد',q:'لماذا يمكن ضغط الغازات بسهولة مقارنة بالسوائل؟',choices:['لأن جسيماتها كبيرة جدًا','لأن بينها فراغات واسعة','لأن جسيماتها لا تتحرك','لأن قوى التجاذب بينها شديدة'],answer:1,why:'الفراغات الكبيرة بين جسيمات الغاز تسمح بتقاربها عندما يقل حجم الوعاء.'},
+{level:'تفسير الانتشار',q:'كيف تنتشر رائحة الطعام من المطبخ إلى بقية المنزل؟',choices:['بسبب الحركة العشوائية لجسيمات الغاز','لأن جسيمات الغاز ثابتة','لأن جسيمات الغاز تتحول إلى صلب','بسبب توقف التصادمات'],answer:0,why:'تنتقل الجسيمات وتختلط نتيجة الحركة العشوائية، فتنتشر من المناطق الأعلى تركيزًا إلى الأقل.'},
+{level:'الانتشار والتدفق',q:'ماذا نسمّي خروج الغاز عبر ثقب صغير في وعاء؟',choices:['التمدد','التصادم المرن','التدفق','التكاثف'],answer:2,why:'التدفق هو خروج الغاز عبر ثقب صغير؛ أما الانتشار فهو تداخل المواد واختلاطها.'},
+{level:'تطبيق قانون جراهام',q:'إذا كانت الكتلة المولية للغاز A أربعة أمثال الكتلة المولية للغاز B، فكم تبلغ نسبة معدل انتشار B إلى A؟',choices:['1 : 4','1 : 2','2 : 1','4 : 1'],answer:2,why:'معدل الانتشار يتناسب عكسيًا مع الجذر التربيعي للكتلة المولية؛ √4 = 2، لذلك النسبة B إلى A تساوي 2 : 1.'}
+];
+const $=id=>document.getElementById(id);let idx=0,points=0,history=[],locked=false;
+function show(screen){['startScreen','quizScreen','resultScreen'].forEach(id=>$(id).classList.toggle('hide',id!==screen));}
+function start(){idx=0;points=0;history=[];locked=false;show('quizScreen');render();}
+function render(){locked=false;const q=questions[idx];$('counter').textContent=`السؤال ${idx+1} من ${questions.length}`;$('score').textContent=`النقاط: ${points}`;$('bar').style.width=`${100*idx/questions.length}%`;$('level').textContent=q.level;$('question').textContent=q.q;$('feedback').className='feedback hide';$('nextBtn').classList.add('hide');$('nextBtn').textContent=idx===questions.length-1?'عرض النتيجة ←':'السؤال التالي ←';$('options').replaceChildren();q.choices.forEach((c,i)=>{const btn=document.createElement('button');btn.type='button';btn.className='choice';const letter=document.createElement('span');letter.className='letter';letter.textContent=['أ','ب','ج','د'][i];const label=document.createElement('span');label.textContent=c;btn.append(letter,label);btn.addEventListener('click',()=>choose(i));$('options').append(btn)});}
+function choose(choice){if(locked)return;locked=true;const q=questions[idx],correct=choice===q.answer;history.push({correct,choice});if(correct)points++;$('score').textContent=`النقاط: ${points}`;Array.from($('options').children).forEach((btn,i)=>{btn.disabled=true;if(i===q.answer)btn.classList.add('right');else if(i===choice)btn.classList.add('wrong')});$('feedback').className=`feedback ${correct?'good':'no'}`;$('feedbackTitle').textContent=correct?'إجابة صحيحة! أحسنتِ ✓':'إجابة غير صحيحة، حاولي الاستفادة من التفسير';$('feedbackText').textContent=q.why;$('nextBtn').classList.remove('hide');$('bar').style.width=`${100*(idx+1)/questions.length}%`;}
+function results(){show('resultScreen');$('finalScore').textContent=`${points} / ${questions.length}`;$('resultTitle').textContent=points===5?'ممتاز! أتقنتِ مراجعة الغازات 🎉':points>=3?'أداء جيد! بقيت بعض التفاصيل':'خطوة جيدة، أعيدي المحاولة';$('resultMessage').textContent=points===5?'أجبتِ عن جميع الأسئلة إجابة صحيحة.':`أجبتِ عن ${points} من ${questions.length} إجابة صحيحة. راجعي التفسيرات ثم أعيدي المحاولة.`;$('review').replaceChildren();questions.forEach((q,i)=>{const div=document.createElement('div');div.className='reviewItem';const title=document.createElement('strong');title.textContent=`${i+1}. ${q.q}`;const status=document.createElement('div');status.className=history[i].correct?'correct':'incorrect';status.textContent=history[i].correct?'✓ إجابتك صحيحة':`✕ الإجابة الصحيحة: ${q.choices[q.answer]}`;div.append(title,status);$('review').append(div)});}
+$('startBtn').addEventListener('click',start);$('againBtn').addEventListener('click',start);$('nextBtn').addEventListener('click',()=>{if(idx===questions.length-1)results();else{idx++;render();}});
+</script>
+</body>
+</html>
